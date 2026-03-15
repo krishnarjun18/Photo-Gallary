@@ -1,0 +1,35 @@
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #6d28d9;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Optional card hover effect */
+.photo-card {
+  transition: all 0.3s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Search bar styling */
+.search-input {
+  border: 1px solid #ddd6fe;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+}
